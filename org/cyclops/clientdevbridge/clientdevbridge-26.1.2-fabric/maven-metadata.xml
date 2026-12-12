@@ -3,8 +3,8 @@
   <groupId>org.cyclops.clientdevbridge</groupId>
   <artifactId>clientdevbridge-26.1.2-fabric</artifactId>
   <versioning>
-    <latest>1.0.0-184</latest>
-    <release>1.0.0-184</release>
+    <latest>1.0.0-187</latest>
+    <release>1.0.0-187</release>
     <versions>
       <version>1.0.0-40</version>
       <version>1.0.0-43</version>
@@ -51,7 +51,8 @@
       <version>1.0.0-177</version>
       <version>1.0.0-180</version>
       <version>1.0.0-184</version>
+      <version>1.0.0-187</version>
     </versions>
-    <lastUpdated>20261211203724</lastUpdated>
+    <lastUpdated>20261212041648</lastUpdated>
   </versioning>
 </metadata>
